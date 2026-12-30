@@ -45,15 +45,15 @@
       "sources": [
         {
           "type": "file",
-          "url": "https://xmind.app/xmind/downloads/Xmind-for-Linux-amd64bit-26.03.04129-202605240806.deb",
-          "sha256": "cf776e8fd82d1f9c949217d265f3b4e79ecf94a4e83b306da93e7fe5675d6043",
+          "url": "https://xmind.app/xmind/downloads/Xmind-for-Linux-amd64bit-27.02.04042-202612282018.deb",
+          "sha256": "3d49f29317b092d87fb0a7f01f6ca16d2fabe8564eb3d890bcac7feab058bd49",
           "dest-filename": "xmind.deb",
           "only-arches": ["x86_64"]
         },
         {
           "type": "file",
-          "url": "https://xmind.app/xmind/downloads/Xmind-for-Linux-arm64bit-26.03.04129-202605250657.deb",
-          "sha256": "68a37305b27441cc5a57a2eeabf2ffd905808bd83e0d6d10da5f28ee4305367d",
+          "url": "https://xmind.app/xmind/downloads/Xmind-for-Linux-arm64bit-27.02.04042-202612300015.deb",
+          "sha256": "066a8ebf2fc132e22ecc43ef8a320f509121401090548b6fa2e21c2dc41e7456",
           "dest-filename": "xmind.deb",
           "only-arches": ["aarch64"]
         },
